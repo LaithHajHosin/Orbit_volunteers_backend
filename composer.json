@@ -1,0 +1,10 @@
+{
+    "name": "your/php-api",
+    "description": "PHP API on Render",
+    "require": {
+        "php": ">=8.0"
+    },
+    "scripts": {
+        "start": "php -S 0.0.0.0:10000"
+    }
+}
